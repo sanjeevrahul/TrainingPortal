@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "appId": "3281edd4-8b0c-4bf9-a699-0b40964be727",
+  "appDisplayName": "HSETrainingPortal",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "41cc1032-a2de-edf8-9b05-a4a0a351084b",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "attendance": {
+          "entitySetName": "hse_attendances",
+          "logicalName": "hse_attendance",
+          "isHidden": false
+        },
+        "cpdrecords": {
+          "entitySetName": "hse_cpdrecords",
+          "logicalName": "hse_cpdrecord",
+          "isHidden": false
+        },
+        "sessionfeedback": {
+          "entitySetName": "hse_sessionfeedbacks",
+          "logicalName": "hse_sessionfeedback",
+          "isHidden": false
+        },
+        "bookings": {
+          "entitySetName": "hse_bookings",
+          "logicalName": "hse_booking",
+          "isHidden": false
+        },
+        "participants": {
+          "entitySetName": "hse_participants",
+          "logicalName": "hse_participant",
+          "isHidden": false
+        },
+        "stockrequests": {
+          "entitySetName": "hse_stockrequests",
+          "logicalName": "hse_stockrequest",
+          "isHidden": false
+        },
+        "trainingprogrammes": {
+          "entitySetName": "hse_trainingprogrammes",
+          "logicalName": "hse_trainingprogramme",
+          "isHidden": false
+        },
+        "trainingsessions": {
+          "entitySetName": "hse_trainingsessions",
+          "logicalName": "hse_trainingsession",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
